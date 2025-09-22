@@ -1,0 +1,4 @@
+SKU,EAN,DESCRICAO,PRECO_UNITARIO,QTDE_MINIMA,NCM,MVA,IMPORTADO,URL_PRODUTO,URL_IMAGEM
+PROD-001,1234567890123,Produto Teste 1,29.99,10,12345678,18.5,Sim,https://produto1.com,https://imagem1.jpg
+PROD-002,1234567890124,Produto Teste 2,49.99,5,12345679,20.0,Não,https://produto2.com,https://imagem2.jpg
+PROD-003,1234567890125,Produto Teste 3,19.50,1,12345680,15.0,Não,https://produto3.com,https://imagem3.jpg

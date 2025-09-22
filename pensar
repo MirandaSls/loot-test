@@ -1,0 +1,17 @@
+Crud Fornecedores
+    create
+    delete
+    put
+    read
+    create Planilha
+        receber
+        Ler um arquivo xls
+        separar os produtos
+    delete Planilha
+
+Produtos
+    fornecedor 
+    create
+    read
+    delete
+
